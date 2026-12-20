@@ -101,7 +101,20 @@ p{margin:0}
 .more .for{font-weight:600;color:var(--ink);font-size:15px;line-height:1.45}
 .more .tag{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--muted);margin-top:auto}
 
+/* App videos */
+.reel-wrap{padding:0 0 56px}
+.reel-head{font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:16px}
+.reel{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;-webkit-overflow-scrolling:touch}
+.clip{flex:none;margin:0;scroll-snap-align:start;display:flex;flex-direction:column;gap:10px}
+.clip video{display:block;width:100%;height:auto;border-radius:18px;background:#0A1424;box-shadow:0 18px 40px rgba(3,10,22,.22)}
+.clip.tall{width:230px}.clip.tall video{aspect-ratio:9/16}
+.clip.wide{width:min(560px,84vw)}.clip.wide video{aspect-ratio:16/9}
+.clip figcaption{font-size:14.5px;line-height:1.4;color:var(--body);font-weight:500}
+.clip figcaption span{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--muted);margin-left:6px}
+
 @media (max-width:900px){
+ .reel-wrap{padding-bottom:40px}
+ .clip.tall{width:min(62vw,240px)}
  .wrap{padding-left:20px;padding-right:20px}
  .hero{grid-template-columns:1fr;padding-top:56px;padding-bottom:80px}
  .hero-phones{display:none}
@@ -194,6 +207,14 @@ p{margin:0}
 <div class="legal-links"><a href="/legal/bitpurge.html">Bitpurge privacy policy</a> · <a href="/legal/bitpurge-terms.html">Terms of use</a></div>
 </div>
 </article>
+<!-- Bitpurge videos -->
+<div class="reel-wrap">
+<div class="reel-head">Watch Bitpurge in action</div>
+<div class="reel">
+<figure class="clip wide"><video controls playsinline preload="none" poster="videos/bitpurge-tour-16x9.jpg"><source src="videos/bitpurge-tour-16x9.mp4" type="video/mp4"></video><figcaption>Bitpurge in 20 seconds<span>0:21</span></figcaption></figure>
+</div>
+</div>
+
 
 <!-- Symmr -->
 <article class="showcase flip">
@@ -231,6 +252,15 @@ p{margin:0}
 <div class="legal-links"><a href="/legal/symmr.html">Symmr privacy policy</a> · <a href="/legal/symmr-terms.html">Terms of use</a></div>
 </div>
 </article>
+<!-- Symmr videos -->
+<div class="reel-wrap">
+<div class="reel-head">Watch Symmr in action</div>
+<div class="reel">
+<figure class="clip tall"><video controls playsinline preload="none" poster="videos/symmr-commercial-9x16.jpg"><source src="videos/symmr-commercial-9x16.mp4" type="video/mp4"></video><figcaption>What's for dinner?<span>0:30</span></figcaption></figure>
+<figure class="clip tall"><video controls playsinline preload="none" poster="videos/symmr-promo-9x16.jpg"><source src="videos/symmr-promo-9x16.mp4" type="video/mp4"></video><figcaption>Recipes from what's in your fridge<span>0:22</span></figcaption></figure>
+</div>
+</div>
+
 
 <!-- SubQueue -->
 <article class="showcase">
@@ -261,6 +291,17 @@ p{margin:0}
 <div class="legal-links"><a href="/legal/subqueue.html">SubQueue privacy policy</a> · <a href="/legal/subqueue-terms.html">Terms of use</a></div>
 </div>
 </article>
+<!-- SubQueue videos -->
+<div class="reel-wrap">
+<div class="reel-head">Watch SubQueue in action</div>
+<div class="reel">
+<figure class="clip wide"><video controls playsinline preload="none" poster="videos/subqueue-tour-16x9.jpg"><source src="videos/subqueue-tour-16x9.mp4" type="video/mp4"></video><figcaption>Every show, one queue<span>0:28</span></figcaption></figure>
+<figure class="clip tall"><video controls playsinline preload="none" poster="videos/subqueue-overview-9x16.jpg"><source src="videos/subqueue-overview-9x16.mp4" type="video/mp4"></video><figcaption>All your platforms, one app<span>0:20</span></figcaption></figure>
+<figure class="clip tall"><video controls playsinline preload="none" poster="videos/subqueue-commute-9x16.jpg"><source src="videos/subqueue-commute-9x16.mp4" type="video/mp4"></video><figcaption>Line it up before you leave<span>0:16</span></figcaption></figure>
+<figure class="clip tall"><video controls playsinline preload="none" poster="videos/subqueue-clips-9x16.jpg"><source src="videos/subqueue-clips-9x16.mp4" type="video/mp4"></video><figcaption>Clip it in one tap<span>0:16</span></figcaption></figure>
+</div>
+</div>
+
 </section>
 
 <section id="more" class="wrap" style="padding-top:32px;padding-bottom:64px">
